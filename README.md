@@ -1,108 +1,54 @@
-<div align="center">
 
-# Aarushi Mathur
+# Hi, I'm Aarushi Mathur
 
-### AI & Machine Learning Engineer
+### Artificial Intelligence | Machine Learning | Software Engineering
 
-*Building intelligent systems through Machine Learning, Deep Learning, Computer Vision, and Natural Language Processing.*
+I'm a final-year B.Tech student specializing in Artificial Intelligence 
+and Machine Learning, with an interest in building intelligent systems 
+and solving real-world problems through technology.
 
-<br>
-
-`Python` • `Machine Learning` • `Deep Learning` • `Computer Vision` • `NLP`
-
-</div>
-
----
-
-## About Me
-
-I am a final-year B.Tech student specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in developing practical, data-driven AI systems.
-
-My work focuses on transforming complex problems into intelligent solutions using **Machine Learning, Deep Learning, Computer Vision, NLP, Agentic AI and Generative AI**. I enjoy exploring the complete AI development lifecycle — from data and model development to evaluation, visualization, and deployment.
+I enjoy working across the entire development lifecycle — from research, 
+experimentation, and model development to building applications and 
+deploying scalable solutions.
 
 ---
 
-## Technical Toolkit
+### Technical Expertise
 
-| Domain               | Technologies                                   |
-| -------------------- | ---------------------------------------------- |
-| **Languages**        | Python, Java, SQL, C                           |
-| **Machine Learning** | Scikit-learn, TensorFlow, Keras, PyTorch       |
-| **Data & Analysis**  | Pandas, NumPy, Matplotlib                      |
-| **Computer Vision**  | OpenCV, YOLO, DeepSORT, CNNs                   |
-| **NLP**              | Sentence Transformers, MiniLM, Text Processing |
-| **AI Systems**       | Transformers, Explainable AI, Multimodal AI    |
-| **Development**      | Git, GitHub, Streamlit, FastAPI, MySQL         |
+- **Artificial Intelligence:** Machine Learning, Deep Learning, 
+  Computer Vision, Natural Language Processing
+- **Emerging AI:** Generative AI, Agentic AI, Multimodal AI, RAG
+- **Software Engineering:** Object-Oriented Programming, Data Structures, 
+  Backend Development, Database Management
+- **AI Engineering:** Explainable AI, Model Optimization, MLOps
 
----
+### Languages & Technologies
 
-## Selected Work
+**Programming Languages**
 
-### CranioNet
+[![Languages](https://skillicons.dev/icons?i=python,java,c,mysql)](https://skillicons.dev)
 
-**AI-Based Forensic Skull Profiling System**
+**AI & Machine Learning**
 
-An AI-powered system for forensic skull analysis that combines **Machine Learning, Deep Learning, Computer Vision, and 3D image processing**. The system uses 3D alignment, landmark-based feature extraction, predictive modeling, and explainable AI to support transparent forensic analysis.
+[![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv)](https://skillicons.dev)
 
-`Machine Learning` `Computer Vision` `3D Processing` `Explainable AI`
+**Development & Deployment**
 
----
-
-### Vulnerable Road User Prediction
-
-**Detection, Tracking and Trajectory Forecasting**
-
-An end-to-end computer vision pipeline for detecting and tracking vulnerable road users and predicting their future trajectories. The system combines object detection, multi-object tracking, motion-based features, and Transformer-based trajectory prediction.
-
-`YOLO` `DeepSORT` `PyTorch` `Transformers` `OpenCV`
+[![Development](https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode,anaconda)](https://skillicons.dev)
 
 ---
 
-### Sustainable Fashion Discovery
+### Currently Exploring
 
-**NLP-Based Sustainable Product Recommendation**
+- LLM-powered applications and context optimization
+- AI agents and intelligent automation
+- Cloud computing, DevOps and MLOps
+- Multimodal learning and model architectures
+- Scalable backend systems
 
-An intelligent recommendation system that identifies sustainable products from large catalogs and generates personalized recommendations using semantic embeddings and similarity-based ranking.
+### Beyond Development
 
-`NLP` `MiniLM` `Sentence Transformers` `Scikit-learn`
-
----
-
-### NARRATEX
-
-**AI-Powered Cognitive Assessment Support**
-
-An AI-powered application designed to enhance cognitive assessments through intelligent text-to-audio support and structured progress tracking. The system combines OCR, text-to-speech processing, and AI-assisted accessibility features.
-
-`Python` `OCR` `Text-to-Speech` `React` `Supabase`
-
----
-
-## Areas of Interest
-
-```text
-Machine Learning          Deep Learning
-Computer Vision          Natural Language Processing
-Multimodal AI            Explainable AI
-Intelligent Systems      AI for Real-World Applications
-```
-
----
-
-## Currently Exploring
-
-* Advanced Deep Learning Architectures
-* Multimodal AI Systems
-* Transformer-Based Models
-* Explainable and Responsible AI
-* Production-Oriented AI Applications
-
----
-
-<div align="center">
-
-### From data to intelligent systems.
-
-**Always learning. Always building. Always exploring.**
-
-</div>
+I'm interested in applied AI research, emerging technologies, 
+and interdisciplinary problem-solving. I enjoy exploring how 
+research-driven ideas can be transformed into practical, 
+reliable, and impactful applications.
